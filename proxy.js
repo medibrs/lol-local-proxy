@@ -7,7 +7,7 @@ const LIVECLIENT_URL = "https://127.0.0.1:2999/liveclientdata/allgamedata";
 const app = express();
 const PORT = 4000;
 
-app.use(cors()); // CORS: khal browser ydir fetch mn localhost
+app.use(cors()); // CORS: khali browser ydir fetch mn localhost
 
 // ---------------- Data Dragon items (for item gold) ----------------
 
@@ -219,7 +219,7 @@ function buildPayload(raw) {
       teams[team].gold += estGold; // use estimated total gold
     }
 
-    // items: nb3tou id + name bach front ydir images
+    // items: nsifto id + name bach front ydir images
     const items = (p.items || []).map((it) => ({
       id: it.itemID,
       name: it.displayName || "",
